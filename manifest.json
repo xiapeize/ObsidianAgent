@@ -1,0 +1,9 @@
+{
+	"id": "obsidian-local-agent",
+	"name": "Local Agent",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "A local-first AI agent that can chat and operate on your notes via tool calling. Works with any OpenAI-compatible API (Ollama, LM Studio, llama.cpp, etc.).",
+	"author": "ObsidianAgent",
+	"isDesktopOnly": true
+}
